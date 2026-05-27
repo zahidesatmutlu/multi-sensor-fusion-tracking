@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+
+# Model weights
+*.pt
+
+# nuScenes dataset
+data/
+
+# Pipeline outputs
+visualized_frames/
+failure_cases/
+metrics_report.json
+tracker_log.json
+
+# macOS
+.DS_Store
