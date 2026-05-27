@@ -4,6 +4,8 @@ Camera + LiDAR + radar object detection, tracking and fusion pipeline
 built on the [nuScenes mini](https://www.nuscenes.org/nuscenes#download)
 dataset.
 
+![demo](assets/demo.gif)
+
 The pipeline performs:
 
 1. Multi-sensor sample ingestion with timestamp synchronisation.
