@@ -1,6 +1,6 @@
 # Multi-Sensor Fusion-Based Object Detection and Tracking System
 
-Camera + LiDAR + radar object detection, tracking and fusion pipeline
+Camera + LiDAR object detection, tracking and fusion pipeline
 built on the [nuScenes mini](https://www.nuscenes.org/nuscenes#download)
 dataset.
 
